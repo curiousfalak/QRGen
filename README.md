@@ -39,9 +39,9 @@ QrRepository (Model)
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/img1.jpeg" width="250"/>
-  <img src="screenshots/img2.jpeg" width="250"/>
-   <img src="screenshots/img3.jpeg" width="250"/> 
+  <img src="img1.jpeg" width="250"/>
+  <img src="img2.jpeg" width="250"/>
+   <img src="img3.jpeg" width="250"/> 
       <img src="screenshots/img4.jpeg" width="250"/>
 </p>
 
