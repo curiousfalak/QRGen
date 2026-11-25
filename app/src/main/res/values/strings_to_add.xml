@@ -1,0 +1,21 @@
+<resources>
+    <string name="screen_title">QR Generator</string>
+    <string name="heading">Turn any text or link into a QR code</string>
+    <string name="subheading">Type below, generate, then save or share the image.</string>
+    <string name="input_label">Text or URL</string>
+    <string name="input_hint">https://example.com</string>
+    <string name="clear_text">Clear text</string>
+    <string name="generate">Generate QR code</string>
+    <string name="empty_hint">Your QR code will appear here.</string>
+    <string name="qr_description">Generated QR code</string>
+    <string name="save_image">Save image</string>
+    <string name="share">Share</string>
+    <string name="share_title">Share QR code</string>
+    <string name="msg_saved">Saved to Pictures/QRGenerator</string>
+    <string name="error_empty">Please enter some text or a URL</string>
+    <string name="error_too_long">Text is too long (max 1000 characters)</string>
+    <string name="error_cannot_fit">Text is too long to fit in a QR code</string>
+    <string name="error_save">Could not save the image</string>
+    <string name="error_share">Could not open the share sheet</string>
+    <string name="error_permission">Permission denied, cannot save</string>
+</resources>
