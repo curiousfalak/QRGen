@@ -36,7 +36,14 @@ QrRepository (Model)
      |-- FileProvider → Share QR Image
 ```
 
+## Screenshots
 
+<p align="center">
+  <img src="screenshots/img1.png" width="250"/>
+  <img src="screenshots/img2.png" width="250"/>
+   <img src="screenshots/img3.png" width="250"/> 
+      <img src="screenshots/img4.png" width="250"/>
+</p>
 
 
 
